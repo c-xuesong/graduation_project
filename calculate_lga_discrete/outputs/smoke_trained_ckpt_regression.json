@@ -1,0 +1,65 @@
+{
+  "lga_config": {
+    "population_size": 8,
+    "generations": 1,
+    "restarts": 1,
+    "seed": 42,
+    "params_path": "train/outputs/smoke_discrete/best_params.pkl"
+  },
+  "eval_config": {
+    "kphase": 3,
+    "t_service": 0.0,
+    "propagation_mode": "two_body",
+    "sequence_base": "one"
+  },
+  "best_run": {
+    "restart_index": 0,
+    "seed": 42,
+    "best_sequence": [
+      9,
+      7,
+      2,
+      8,
+      3,
+      5,
+      4,
+      6,
+      10,
+      1
+    ],
+    "best_total_dv_mps": 7753.324029957736,
+    "best_total_dv_kmps": 7.753324029957736,
+    "best_total_time_s": 2366511.2326934566,
+    "mission_legs_count": 11,
+    "return_leg_dv_mps": 277.1974188510292,
+    "return_leg_time_s": 172327.9810591918,
+    "generations": 1,
+    "population_size": 8
+  },
+  "runs": [
+    {
+      "restart_index": 0,
+      "seed": 42,
+      "best_sequence": [
+        9,
+        7,
+        2,
+        8,
+        3,
+        5,
+        4,
+        6,
+        10,
+        1
+      ],
+      "best_total_dv_mps": 7753.324029957736,
+      "best_total_dv_kmps": 7.753324029957736,
+      "best_total_time_s": 2366511.2326934566,
+      "mission_legs_count": 11,
+      "return_leg_dv_mps": 277.1974188510292,
+      "return_leg_time_s": 172327.9810591918,
+      "generations": 1,
+      "population_size": 8
+    }
+  ]
+}

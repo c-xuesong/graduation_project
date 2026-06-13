@@ -1,0 +1,5 @@
+target_count,method,runs,best_dv_kmps,mean_dv_kmps,std_dv_kmps,mean_runtime_s,mean_convergence_generation
+10,Continuous-Rank,20,5.352203,5.469484,0.078337,48.81,64.7
+10,Discrete-Mutation,20,5.346731,5.431341,0.054765,44.133,49.9
+20,Continuous-Rank,20,5.798864,6.042445,0.157068,129.364,114.2
+20,Discrete-Mutation,20,5.765198,5.96791,0.127156,124.858,86.2

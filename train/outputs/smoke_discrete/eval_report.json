@@ -1,0 +1,24 @@
+{
+  "variant": "discrete",
+  "validation_tasks": 2,
+  "target_count_hist": {
+    "20": 2
+  },
+  "baseline_ckpt": "lga/algorithms/population_based/2023_04_lga_v4.pkl",
+  "candidate_ckpt": "train/outputs/smoke_discrete/best_params.pkl",
+  "baseline_summary_mps": {
+    "mean": 13991.104968168012,
+    "std": 130.4721194182266,
+    "best": 13860.632848749787,
+    "worst": 14121.57708758624,
+    "count": 2
+  },
+  "candidate_summary_mps": {
+    "mean": 13991.104968168012,
+    "std": 130.4721194182266,
+    "best": 13860.632848749787,
+    "worst": 14121.57708758624,
+    "count": 2
+  },
+  "delta_mean_mps": 0.0
+}

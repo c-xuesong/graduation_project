@@ -1,0 +1,5 @@
+target_count,algorithm,runs,best_dv_kmps,mean_dv_kmps,std_dv_kmps,mean_runtime_s,mean_convergence_generation
+10,LGA,20,5.346741,5.447851,0.053911,44.184,49.75
+10,GA,20,5.354461,5.509924,0.105155,70.518,94
+20,LGA,20,5.761127,5.985022,0.137144,124.025,85
+20,GA,20,5.786703,6.131474,0.173791,193.422,158.3

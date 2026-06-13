@@ -1,0 +1,47 @@
+Root Cause Report
+
+1) kphase invariance test (should differ if kphase effective):
+kphase=1: 7.882754950887 km/s
+kphase=3: 7.882754950887 km/s
+kphase=10: 7.882754950887 km/s
+
+2) Table III mismatch between PDF-extracted rows and tool_cal/test_paper_repro.py table:
+Columns: (inclination, RAAN, true_anomaly)
+target05: ours=(14.4018, 291.708, 283.14) ; paper=(14.4018, 291.708, 7.704)
+target06: ours=(15.147, 154.944, 7.704) ; paper=(15.147, 154.944, 337.392)
+target07: ours=(4.167, 82.332, 337.392) ; paper=(4.167, 82.332, 77.616)
+target08: ours=(9.7254, 30.024, 77.616) ; paper=(9.7254, 30.024, 225.432)
+target09: ours=(0.0864, 42.012, 225.432) ; paper=(0.0864, 42.012, 12.888)
+target10: ours=(14.58, 85.5, 12.888) ; paper=(14.58, 85.5, 89.532)
+target11: ours=(9.0162, 77.148, 89.532) ; paper=(9.0162, 77.148, 307.08)
+target12: ours=(12.2994, 289.8, 307.08) ; paper=(12.2994, 289.8, 211.608)
+target13: ours=(7.8966, 82.152, 211.608) ; paper=(7.8966, 82.152, 246.816)
+target14: ours=(2.2014, 168.12, 246.816) ; paper=(2.2014, 168.12, 151.668)
+target15: ours=(5.805, 65.196, 151.668) ; paper=(5.805, 65.196, 300.348)
+target16: ours=(3.9312, 75.708, 300.348) ; paper=(3.9312, 75.708, 269.64)
+target17: ours=(3.6108, 347.508, 269.64) ; paper=(3.6108, 347.508, 188.604)
+target18: ours=(12.6612, 186.696, 188.604) ; paper=(12.6612, 186.696, 299.448)
+target19: ours=(15.561, 81.972, 299.448) ; paper=(15.561, 81.972, 57.492)
+target20: ours=(4.806, 157.068, 57.492) ; paper=(4.806, 157.068, 283.14)
+
+3) Evidence snippets from PDF stream:
+kphase snippet:
+(\022)]TJ/F30 6.9738 Tf 9.105 -1.495 Td [(t)]TJ 3.508 5.95 Td [(n)]TJ/F29 4.9813 Tf 4.925 -0.996 Td [(t)]TJ/F28 9.9626 Tf 3.804 -3.459 Td [(\051)]TJ/F101 10.25 Tf 3.874 0 Td [(,)]TJ -562.183 -12 Td [(number)-350(of)-350(re)25(v)20(olutions)-350(in)-350(phasing)-350(maneuv)15(er)]TJ/F31 9.9626 Tf 187.164 0 Td [(k)]TJ/F30 6.9738 Tf 5.187 -1.495 Td [(phase)]TJ/F101 10.25 Tf -202.601 -10.505 Td [(2:)-350(Initialize)-350(netw)10(ork)-350(parameters)]TJ/F31 9.9626 Tf 137.216 0 Td [(\017)]TJ/F101 10.25 Tf -137.216 -12 Td [(3:)]TJ/F100 10.25 Tf 11.562 0 Td [(f)25(or)]TJ/F101 10.25 Tf 16.421 0 Td [(iterations)-350(=)-350(1,...,)]TJ/F31 9.9626 Tf 72.63
+
+Table IV snippet:
+T)93(ABLE)-350(IV:)-350(The)-350(rendezv)20(ous)-350(sequence)-350(of)-350(each)-350(rendezv)20(ous)-350(mission.)]TJ
+0 g 0 G
+ET
+q
+1 0 0 1 109.331 729.995 cm
+[]0 d 0 J 0.82 w 0 0 m 392 0 l S
+Q
+BT
+/F101 8.2192 Tf 115.309 719.613 Td [(The)-350(number)-350(of)-350(SSC)-10038(Rendezv)20(ous)-350(sequence)-10039(T)80(otal)-350(speed)-350(increment)]TJ
+ET
+q
+1 0 0 1 109.331 714.523 cm
+[]0 d 0 J 0.513 w 0 0 m 392 0 l S
+Q
+BT
+/F101 8.2192 Tf 132.873 704.295 Td [(10)-350(tar)18(gets)-10256(SSC-4-7-9-2-3-5-8-10-6-1-SSC)-11248(5.2672)]TJ 0 -9.963 Td [(15)-350(tar)18(gets)-6924(SSC-4-14-7-9-2-3-5-12-8-15-13-11-10-6-1-SSC)-7915(5.7876)]TJ -14.964 -9.963 Td [(20)-350(tar)18(gets)-350(\0500,)-350(18)]TJ/F83 5.9776 Tf 55.734 2.813 Td [(\016)]TJ/F101 8.2192 Tf 4.317 -2.813 Td [(\051)-1771(SSC-14-9-2-3-5-12-17-8-15-7-16-13-11-19-10-1-6-18-20-4-SSC)-4583(6.9614)]TJ -61.078 -9.962 Td [(20)-350(tar)18(gets)-35

@@ -1,0 +1,2 @@
+{"outer_iter": 0, "elapsed_s": 0.0, "train_proxy_mean_mps": null, "val_mean_mps": 7252.330798914265, "best_val_mean_mps": 7252.330798914265, "status": "baseline"}
+{"outer_iter": 1, "elapsed_s": 351.891624699987, "train_proxy_mean_mps": 6664.868971305672, "train_proxy_best_mps": 6493.148721927556, "val_mean_mps": 7252.330798914265, "best_val_mean_mps": 7252.330798914265, "sigma": 0.02, "learning_rate": 0.01}

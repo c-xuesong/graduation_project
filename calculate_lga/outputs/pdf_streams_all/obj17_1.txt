@@ -1,0 +1,95 @@
+0 g 0 G
+0 g 0 G
+BT
+/F99 18.1818 Tf 61.689 709.291 Td [(GEO)-278(spacecr)10(aft)-278(rendezv)25(ous)]TJ 0 -23.911 Td [(sequence)-278(mission)-278(planning)]TJ 0 -23.91 Td [(based)-278(on)-278(data)-278(augmented)]TJ 0 -23.91 Td [(REINFORCE)-278(algor)-15(ithm)]TJ/F100 8.2192 Tf 0 -58.78 Td [(Shuanghong)-375(W)50(u)]TJ/F101 8.2192 Tf 0 -9.963 Td [(Harbin)-350(Institute)-350(of)-350(T)70(echnology)65(,)-350(Harbin)-350(150001,)-350(China)]TJ/F100 8.2192 Tf 0 -14.944 Td [(Y)85(anning)-375(Guo)]TJ/F101 8.2192 Tf 0 -9.962 Td [(Harbin)-350(Institute)-350(of)-350(T)70(echnology)65(,)-350(Harbin)-350(150001,)-350(China)]TJ 0 -9.963 Td [(Zhengzhou)-350(Research)-350(Institute,)-350(Harbin)-350(Institute)-350(of)-350(T)70(echnology)65(,)]TJ 0 -9.962 Td [(Zhengzhou)-350(450000,)-350(China)]TJ/F100 8.2192 Tf 0 -14.944 Td [(Chuanjiang)-375(Li)]TJ/F101 8.2192 Tf 0 -9.963 Td [(Harbin)-350(Institute)-350(of)-350(T)70(echnology)65(,)-350(Harbin)-350(150001,)-350(China)]TJ/F100 8.2192 Tf 0 -14.944 Td [(Guangtao)-375(Ran)]TJ/F101 8.2192 Tf 52.405 0 Td [(,)-350(Member)40(,)-350(IEEE)]TJ -52.405 -9.963 Td [(Harbin)-350(Institute)-350(of)-350(T)70(echnology)65(,)-350(Harbin)-350(150001,)-350(China)]TJ/F100 8.2192 Tf 0 -14.944 Td [(Bohui)-375(W)65(ang)]TJ/F101 8.2192 Tf 44.572 0 Td [(,)-350(Senior)-350(Member)40(,)-350(IEEE)]TJ -44.572 -9.962 Td [(Xi'an)-350(Jiaotong)-350(Uni)25(v)15(ersity)65(,)-350(Xi'an)-350(710049,)-350(China)]TJ/F100 8.2192 Tf 0 -14.944 Td [(Muhammad)-375(Zubair)-375(Ashraf)]TJ/F101 8.2192 Tf 0 -9.963 Td [(Harbin)-350(Institute)-350(of)-350(T)70(echnology)65(,)-350(Harbin)-350(150001,)-350(China)]TJ/F102 8.2192 Tf 14.944 -24.906 Td [(Abstract\227)]TJ/F100 8.2192 Tf 41.073 0 Td [(This)-552(paper)-552(pr)18(oposes)-553(a)-552(fast)-552(multi-spacecraft)-552(r)18(en-)]TJ -56.017 -9.963 Td [(dezv)10(ous)-625(sequence)-625(mission)-625(planning)-625(algorithm)-625(based)-625(on)-625(neural)]TJ 0 -9.963 Td [(combinatorial)-278(optimization)-278(\050NCO\051)-278(and)-279(deep)-278(r)18(einf)25(or)18(cement)-278(lear)15(ning)]TJ 0 -9.962 Td [(\050DRL\051.)-525(The)-524(algorithm)-525(can)-525(addr)18(ess)-525(r)18(end)1(ezv)10(ous)-525(r)18(equir)18(ements)-525(f)25(or)]TJ 0 -9.963 Td [(v)10(arious)-489(GEO)-490(spacecraft)-489(on-orbit)-490(ser)10(vicing)-489(missions,)-490(such)-489(as)-490(on-)]TJ 0 -9.963 Td [(orbit)-536(maintenance)-535(and)-536(on-orbit)-536(r)18(efueling)15(.)-535(In)-536(order)-536(to)-535(meet)-536(the)]TJ 0 -9.962 Td [(fast)-316(decision-making)-317(needs)-316(of)-316(multi-spacecraft)-317(r)18(endezv)10(ous)-316(missions)]TJ 0 -9.963 Td [(and)-597(ensur)18(e)-596(the)-597(successful)-597(completion)-596(of)-597(the)-597(missions,)-596(we)-597(tak)10(e)]TJ 0 -9.963 Td [(adv)10(antage)-382(of)-383(the)-382(fast)-383(calculation)-382(speed)-382(of)-383(the)-382(DRL)-382(algorithm)-383(and)]TJ 0 -9.962 Td [(mak)10(e)-448(some)-448(unique)-449(designs)-448(to)-448(addr)18(ess)-448(the)-448(challenges)-449(of)-448(missions,)]TJ 0 -9.963 Td [(and)-468(\002nally)-467(pr)18(opose)-468(the)-468(data)-468(augmented)-467(REINFORCE)-468(algorithm)]TJ 0 -9.963 Td [(\050D)35(ARA\051.)-439(The)-440(algorithm)-439(can)-439(rapidly)-440(plan)-439(the)-440(optimal)-439(r)18(endezv)10(ous)]TJ 0 -9.962 Td [(sequence)-328(f)25(or)-328(multiple)-329(GEO)-328(tar)10(gets)-328(and)-328(minimize)-329(fuel)-328(consumption)]TJ
+0 g 0 G
+/F101 8.2192 Tf 3.294 -23.652 Td [(This)-340(w)10(ork)-341(w)10(as)-340(supported)-340(by)-340(the)-340(National)-341(Natural)-340(Science)-340(F)15(oundation)]TJ -3.294 -9.963 Td [(of)-430(China)-430(\050Grant)-431(No.)-430(62473110,)-430(62273118\051)-430(and)-430(the)-431(Fundamental)-430(Re-)]TJ 0 -9.962 Td [(search)-319(Funds)-319(for)-319(the)-318(Central)-319(Uni)25(v)15(ersities)-319(\050Grant)-319(No.)-319(2023FRFK02043\051)]TJ 0 -9.963 Td [(and)-474(Natural)-475(Sci)1(ence)-475(F)15(oundation)-474(of)-474(Heilongjiang)-475(Pro)15(vince\050Grant)-474(No.)]TJ 0 -9.963 Td [(LH2022F023\051.)-354(and)-353(National)-354(K)25(e)15(y)-354(Laboratory)-354(of)-353(Space)-354(Intelligent)-354(Con-)]TJ 0 -9.962 Td [(trol)-350(F)15(oundation\050Grant)-350(No.)-350(2023-JCJQ-LB-006-19\051.)]TJ/F103 8.2192 Tf 0 -9.963 Td [(\050Corr)37(esponding)-350(author:)-350(Guangtao)-350(Ran\051)]TJ/F101 8.2192 Tf 0 -14.944 Td [(Shuanghong)-840(W)50(u,)-841(Y)100(anning)-840(Guo,)-840(Chuanjiang)-840(Li,)-841(Guangtao)-840(Ran)]TJ 0 -9.963 Td [(and)-956(Muhammad)-957(Zubair)-956(Ashraf)-957(are)-956(with)-957(the)-956(Department)-957(of)]TJ 0 -9.962 Td [(Control)-652(Science)-652(and)-652(Engi)1(neering,)-652(Harbin)-652(Institute)-652(of)-652(T)70(echnology)65(,)]TJ 0 -9.963 Td [(Harbin)-1522(150001,)-1523(China.)]TJ/F103 8.2192 Tf 108.768 0 Td [(\050e-mail:)]TJ
+0 0 1 rg 0 0 1 RG
+ [-1522(21b904022@stu.hit.edu.cn)]TJ
+0 g 0 G
+ [(;)]TJ
+0 0 1 rg 0 0 1 RG
+ -108.768 -9.962 Td [(guoyn@hit.edu.cn)]TJ
+0 g 0 G
+ [(;)]TJ
+0 0 1 rg 0 0 1 RG
+ [-1459(lic)15(huan@hit.edu.cn)]TJ
+0 g 0 G
+ [(;)]TJ
+0 0 1 rg 0 0 1 RG
+ [-1460(r)15(anguangtao@hit.edu.cn)]TJ
+0 g 0 G
+ [(;)]TJ
+0 0 1 rg 0 0 1 RG
+ 0 -9.963 Td [(22BF04086@stu.hit.edu.cn)]TJ
+0 g 0 G
+ [(\051)]TJ/F101 8.2192 Tf 93.172 0 Td [(.)-647(Y)100(anning)-648(Guo)-647(is)-647(also)-648(with)-647(Zhengzhou)]TJ -93.172 -9.963 Td [(Research)-936(Institute,)-937(Harbin)-936(Institute)-937(of)-936(T)70(echnology)65(,)-937(Zhengzhou)]TJ 0 -9.962 Td [(450000,)-562(China.)-561(Bohui)-562(W)80(ang)-562(is)-561(with)-562(the)-562(School)-562(of)-561(Cyber)-562(Science)]TJ 0 -9.963 Td [(and)-616(Engineering,)-615(Xi'an)-616(Jiaotong)-616(Uni)25(v)15(ersity)65(,)-615(Xi'an)-616(710049,)-616(China.)]TJ/F103 8.2192 Tf 0 -9.963 Td [(\050email:)]TJ
+0 0 1 rg 0 0 1 RG
+ [(wang31aa@126.com)]TJ
+0 g 0 G
+ [(\051.)]TJ
+ET
+q
+1 0 0 1 61.689 72.139 cm
+[]0 d 0 J 0.398 w 0 0 m 59.776 0 l S
+Q
+BT
+/F101 8.2192 Tf 61.689 60.722 Td [(0018-9251)-350(\251)-350(2025)-350(IEEE)]TJ
+0 g 0 G
+/F100 8.2192 Tf 251.058 686.492 Td [(while)-372(completing)-373(all)-372(r)18(endezv)10(ous)-372(missions.)-373(It)-372(is)-373(implemented)-372(based)]TJ 0 -9.963 Td [(on)-303(the)-303(REINFORCE)-303(algorithm)-302(using)-303(a)-303(multi-head)-303(attention)-303(neural)]TJ 0 -9.963 Td [(netw)10(ork.)-616(In)-616(order)-615(to)-616(solv)10(e)-616(the)-616(pr)18(oblem)-616(that)-616(DRL)-615(training)-616(is)]TJ 0 -9.962 Td [(dif\002cult)-285(due)-284(to)-285(the)-284(time-v)10(arying)-285(characteristics)-284(of)-285(the)-284(space)-285(tar)10(gets')]TJ 0 -9.963 Td [(positions,)-274(a)-275(data)-274(augmentation)-274(method)-275(is)-274(designed)-274(to)-275(str)18(engthen)-274(the)]TJ 0 -9.962 Td [(lear)15(ning)-268(weights)-269(of)-268(differ)18(ent)-269(parameters.)-268(In)-268(order)-269(to)-268(solv)10(e)-269(the)-268(pr)18(ob-)]TJ 0 -9.963 Td [(lem)-342(of)-342(tri)10(vial)-342(objecti)10(v)10(e)-342(function)-341(gradient)-342(and)-342(slo)10(w)-342(iteration)-342(caused)]TJ 0 -9.963 Td [(by)-234(the)-235(dense)-234(distrib)20(ution)-235(of)-234(orbital)-235(planes,)-234(a)-235(loss)-234(function)-235(i)1(s)-235(designed)]TJ 0 -9.962 Td [(to)-405(impr)18(o)10(v)10(e)-405(the)-405(ear)15(ning)-405(ef\002ciency)-406(of)-405(the)-405(neural)-405(netw)10(ork.)-405(Thr)18(ough)]TJ 0 -9.963 Td [(multiple)-607(comparati)10(v)10(e)-607(experiments)-606(with)-607(existing)-607(algorithms,)-607(the)]TJ 0 -9.963 Td [(calculation)-370(speed)-370(of)-370(D)35(ARA)-370(signi\002cantly)-371(exceeds)-370(that)-370(of)-370(commonly)]TJ 0 -9.962 Td [(used)-322(heuristic)-323(mission)-322(planning)-322(algorithms.)-323(The)-322(r)18(esults)-323(accuracy)-322(is)]TJ 0 -9.963 Td [(better)-450(than)-451(that)-450(of)-451(v)10(arious)-450(meta-heuristic)-450(algorithms)-451(and)-450(typical)]TJ 0 -9.963 Td [(r)18(einf)25(or)18(cement)-515(lear)15(ning)-515(algorithm,)-515(which)-516(pr)18(o)10(v)10(es)-515(the)-515(effecti)10(v)10(eness)]TJ 0 -9.962 Td [(and)-375(superiority)-375(of)-375(the)-375(pr)18(oposed)-375(algorithm.)]TJ/F102 8.2192 Tf 14.944 -15.04 Td [(Index)-391(T)92(erms\227)]TJ/F100 8.2192 Tf 51.771 0 Td [(Mission)-391(Planning;)-391(GEO)-390(Satellite;)-391(On-orbit)-391(Ser)37(-)]TJ -66.715 -9.963 Td [(vicing;)-375(Deep)-375(Reinf)25(or)18(cement)-375(Lear)15(ning;)-375(Attention)-375(Netw)10(ork)]TJ/F99 9.9626 Tf 0 -37.031 Td [(I.)-800(INTR)20(ODUCTION)]TJ/F101 10.25 Tf 14.944 -16.981 Td [(Spacecraft)-710(rendezv)20(ous)-709(sequence)-710(mission)-709(planning)]TJ -14.944 -12 Td [(constitutes)-286(an)-286(optimization)-287(problem)-286(aimed)-286(at)-286(determining)]TJ 0 -12 Td [(the)-440(rendezv)20(ous)-440(sequence)-440(in)-440(which)-440(one)-440(or)-440(more)-440(service)]TJ 0 -12 Td [(spacecraft)-388(\050SSC\051)-388(eng)5(age)-388(with)-388(multiple)-388(tar)18(get)-388(spacecraft.)]TJ 0 -12 Td [(W)40(ith)-411(the)-412(adv)25(ancement)-411(of)-412(space)-411(technology)65(,)-412(research)-411(on)]TJ 0 -12 Td [(on-orbit)-551(servicing)-552(technology)-551([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(1)]TJ
+0 g 0 G
+ [(],)-551([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(2)]TJ
+0 g 0 G
+ [(])-552(has)-551(become)-551(in-)]TJ 0 -12 Td [(creasingly)-321(profound,)-321(and)-321(spacecraft)-321(rendezv)20(ous)-321(sequence)]TJ 0 -12 Td [(optimization)-255(is)-256(the)-255(foundation)-256(for)-255(man)15(y)-256(on-orbit)-255(servicing)]TJ 0 -12 Td [(missions)-471(\050including)-471(on-orbit)-472(refueling,)-471(on-orbit)-471(mainte-)]TJ 0 -12 Td [(nance,)-503(and)-503(debris)-504(remo)15(v)25(al\051.)-503(The)-503(rendezv)20(ous)-503(tar)18(gets)-503(in)]TJ 0 -12 Td [(this)-282(paper)-282(are)-282(geostationary)-282(Earth)-282(orbi)1(t)-282(\050GEO\051)-282(spacecraft.)]TJ 0 -12 Td [(GEO)-556(spacecraft)-556(ha)20(v)15(e)-556(high)-557(intrinsic)-556(v)25(alue)-556(and)-556(service)]TJ 0 -12 Td [(costs,)-361(and)-362(GEO)-361(space)-362(resources)-361(are)-362(precious.)-361(Therefore,)]TJ 0 -12 Td [(it)-363(is)-363(important)-362(to)-363(study)-363(the)-363(rendezv)20(ous)-362(mission)-363(planning)]TJ 0 -12 Td [(algorithms)-420(for)-421(GEO)-420(spacecraft)-421(to)-420(guarantee)-421(the)-420(smooth)]TJ 0 -12 Td [(and)-350(ef)25(\002cient)-350(completion)-350(of)-350(on-orbit)-350(servicing)-350(missions.)]TJ 14.944 -12 Td [(Mission)-700(planning)-700(in)40(v)20(olv)15(es)-700(modeling)-699(problems)-700(as)]TJ -14.944 -12 Td [(mix)15(ed-inte)15(ger)-532(optimization)-531(models)-532(to)-532(\002nd)-532(the)-531(optimal)]TJ 0 -12 Td [(objecti)25(v)15(e)-358(function)-358(with)-358(some)-358(constraints.)-358(So)-358(the)-358(mission)]TJ 0 -12 Td [(planning)-378(problem)-379(belongs)-378(to)-378(the)-378(realm)-379(of)-378(mix)15(ed)-378(inte)15(ger)]TJ 0 -12 Td [(nonlinear)-327(programming)-327(problem)-327(\050MINLP\051.)-327(This)-327(problem)]TJ 0 -12 Td [(can)-333(be)-333(con)40(v)15(erted)-333(into)-333(a)-333(combinat)1(orial)-333(optimization)-333(prob-)]TJ 0 -12 Td [(lem)-417(\050COP\051)-417(under)-418(certain)-417(conditions,)-417(including)-417(tra)20(v)15(eling)]TJ 0 -12 Td [(salesman)-567(problem)-566(\050TSP\051)-567(and)-567(v)15(ehicle)-566(routing)-567(problem)]TJ 0 -12 Td [(\050VRP\051.)-287(Spacecraft)-287(rendezv)20(ous)-287(sequence)-287(mission)-287(planning)]TJ 0 -12 Td [(in)-350(this)-350(paper)-350(belongs)-350(to)-350(this)-350(cate)15(gory)65(.)]TJ 14.944 -12 Td [(In)-562(multi-spacecraft)-562(rendezv)20(ous)-563(missions,)-562(each)-562(ren-)]TJ -14.944 -12 Td [(dezv)20(ous)-430(is)-430(usually)-429(di)25(vided)-430(into)-430(tw)10(o)-430(steps:)-429(orbital)-430(plane)]TJ 0 -12 Td [(change)-401(maneuv)15(er)-402(and)-401(phasing)-401(maneuv)15(er)-402([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(3)]TJ
+0 g 0 G
+ [(],)-401([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(4)]TJ
+0 g 0 G
+ [(],)-401(where)]TJ 0 -12 Td [(the)-382(v)15(elocity)-382(i)1(mpulse,)-382(timing,)-382(and)-382(the)-381(o)15(v)15(erall)-382(rendezv)20(ous)]TJ 0 -12 Td [(sequence)-261(need)-262(to)-261(be)-262(determined)-261(through)-262(mission)-261(planning)]TJ 0 -12 Td [(algorithms.)-244(Existing)-244(mission)-245(planning)-244(methods)-244(are)-244(mainly)]TJ 0 -12 Td [(based)-347(on)-346(meta-heuristic)-347(algorithms,)-347(including)-347(genet)1(ic)-347(al-)]TJ 0 -12 Td [(gorithm)-260(\050GA\051)-260([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(5)]TJ
+0 g 0 G
+ [(],)-260(ant)-260(colon)15(y)-260(optimization)-260(\050A)40(CO\051)-260([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(6)]TJ
+0 g 0 G
+ [(],)-260([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(7)]TJ
+0 g 0 G
+ [(],)]TJ 0 -12 Td [([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(8)]TJ
+0 g 0 G
+ [(],)-458(simulated)-457(annealing)-458(\050SA\051)-457([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(9)]TJ
+0 g 0 G
+ [(],)-458([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(10)]TJ
+0 g 0 G
+ [(],)-458(particle)-457(sw)10(arm)]TJ 0 -12 Td [(optimization)-357(\050PSO\051)-356([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(11)]TJ
+0 g 0 G
+ [(])-357(and)-356(other)-357(algorithms)-357([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(12)]TJ
+0 g 0 G
+ [(],)-356([)]TJ
+0 0 1 rg 0 0 1 RG
+ [(13)]TJ
+0 g 0 G
+ [(].)]TJ 0 -12 Td [(These)-347(methods)-346(require)-347(multiple)-347(iterations)-346(to)-347(\002nd)-347(the)-346(op-)]TJ 0 -12 Td [(timal)-280(solution)-281(for)-280(each)-281(input,)-280(incurring)-281(a)-280(certain)-281(time)-280(cost)]TJ 0 -12 Td [(each)-241(time)-242(the)15(y)-241(are)-241(used.)-242(Additionally)65(,)-241(meta-heuristic)-241(algo-)]TJ 0 -12 Td [(rithms)-244(depend)-243(on)-244(the)-243(selection)-244(of)-243(h)5(yperparameters)-244(such)-243(as)]TJ
+0 g 0 G
+/F101 8.2192 Tf -251.058 -23.91 Td [(IEEE)-350(TRANSA)40(CTIONS)-350(ON)-350(AER)40(OSP)92(A)40(CE)-350(AND)-350(ELECTR)40(ONIC)-350(SYSTEMS)-1198(V)40(OL.)-350(XX,)-350(No.)-350(XX)-1199(XXXXX)-350(2025)-11062(1)]TJ
+0 g 0 G
+ET

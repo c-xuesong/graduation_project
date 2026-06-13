@@ -1,0 +1,283 @@
+{
+  "assumptions": {
+    "input_case": "tool_cal.test_paper_repro.build_paper_table3_case()",
+    "sequence_base": "one-based (paper sequences)",
+    "dynamics_propagation_for_custom_loops": "two_body",
+    "note": "No existing source file modified; this is an isolated study script."
+  },
+  "experiments": [
+    {
+      "experiment": "current_kphase10",
+      "notes": "Same current evaluator but kphase=10 (shows kphase trade-off).",
+      "scenario_results": [
+        {
+          "name": "N10",
+          "n_targets": 10,
+          "paper_total_kmps": 5.2672,
+          "model_total_kmps": 4.675145564398571,
+          "abs_error_kmps": 0.5920544356014288,
+          "rel_error_pct": 11.240401647961514
+        },
+        {
+          "name": "N15",
+          "n_targets": 15,
+          "paper_total_kmps": 5.7876,
+          "model_total_kmps": 5.530764688049428,
+          "abs_error_kmps": 0.25683531195057263,
+          "rel_error_pct": 4.437682492753
+        },
+        {
+          "name": "N20",
+          "n_targets": 20,
+          "paper_total_kmps": 6.9614,
+          "model_total_kmps": 6.397719438290382,
+          "abs_error_kmps": 0.5636805617096181,
+          "rel_error_pct": 8.097229892113914
+        }
+      ],
+      "sum_abs_error_kmps": 1.4125703092616195,
+      "max_abs_error_kmps": 0.5920544356014288
+    },
+    {
+      "experiment": "custom_current_leg_time_t1_plus_t2",
+      "notes": "Keep current leg dv, but use leg_time = t1 + t2 in mission propagation.",
+      "scenario_results": [
+        {
+          "name": "N10",
+          "n_targets": 10,
+          "paper_total_kmps": 5.2672,
+          "model_total_kmps": 5.5629695712580896,
+          "abs_error_kmps": 0.29576957125808967,
+          "rel_error_pct": 5.615309296364096
+        },
+        {
+          "name": "N15",
+          "n_targets": 15,
+          "paper_total_kmps": 5.7876,
+          "model_total_kmps": 7.493957647310669,
+          "abs_error_kmps": 1.7063576473106687,
+          "rel_error_pct": 29.482992040062697
+        },
+        {
+          "name": "N20",
+          "n_targets": 20,
+          "paper_total_kmps": 6.9614,
+          "model_total_kmps": 8.51742331355119,
+          "abs_error_kmps": 1.5560233135511892,
+          "rel_error_pct": 22.352160679621758
+        }
+      ],
+      "sum_abs_error_kmps": 3.5581505321199476,
+      "max_abs_error_kmps": 1.7063576473106687
+    },
+    {
+      "experiment": "baseline_current_kphase3",
+      "notes": "Current tool_cal evaluator: noncoplanar_transfer + sequence_mission, kphase=3",
+      "scenario_results": [
+        {
+          "name": "N10",
+          "n_targets": 10,
+          "paper_total_kmps": 5.2672,
+          "model_total_kmps": 5.4225587022345625,
+          "abs_error_kmps": 0.1553587022345626,
+          "rel_error_pct": 2.949550087989114
+        },
+        {
+          "name": "N15",
+          "n_targets": 15,
+          "paper_total_kmps": 5.7876,
+          "model_total_kmps": 7.710761416208953,
+          "abs_error_kmps": 1.923161416208953,
+          "rel_error_pct": 33.22899675528635
+        },
+        {
+          "name": "N20",
+          "n_targets": 20,
+          "paper_total_kmps": 6.9614,
+          "model_total_kmps": 9.290532304588318,
+          "abs_error_kmps": 2.3291323045883177,
+          "rel_error_pct": 33.457814585978646
+        }
+      ],
+      "sum_abs_error_kmps": 4.407652423031833,
+      "max_abs_error_kmps": 2.3291323045883177
+    },
+    {
+      "experiment": "variant_eq18_plus_geo_t2",
+      "notes": "Alternative Eq(18)-style trans_time=(k+xi/360)T, xi from geometric angles, leg_time=t2",
+      "scenario_results": [
+        {
+          "name": "N10",
+          "n_targets": 10,
+          "paper_total_kmps": 5.2672,
+          "model_total_kmps": 5.785794282611356,
+          "abs_error_kmps": 0.5185942826113559,
+          "rel_error_pct": 9.84572984909166
+        },
+        {
+          "name": "N15",
+          "n_targets": 15,
+          "paper_total_kmps": 5.7876,
+          "model_total_kmps": 7.82958632176074,
+          "abs_error_kmps": 2.0419863217607395,
+          "rel_error_pct": 35.28209139817436
+        },
+        {
+          "name": "N20",
+          "n_targets": 20,
+          "paper_total_kmps": 6.9614,
+          "model_total_kmps": 10.486382524430924,
+          "abs_error_kmps": 3.524982524430924,
+          "rel_error_pct": 50.63611521290148
+        }
+      ],
+      "sum_abs_error_kmps": 6.085563128803019,
+      "max_abs_error_kmps": 3.524982524430924
+    },
+    {
+      "experiment": "variant_eq18_plus_geo_t1_plus_t2",
+      "notes": "Eq(18)-style + geometric xi, but mission propagation uses leg_time=t1+t2",
+      "scenario_results": [
+        {
+          "name": "N10",
+          "n_targets": 10,
+          "paper_total_kmps": 5.2672,
+          "model_total_kmps": 5.874218574949042,
+          "abs_error_kmps": 0.6070185749490422,
+          "rel_error_pct": 11.524502106414076
+        },
+        {
+          "name": "N15",
+          "n_targets": 15,
+          "paper_total_kmps": 5.7876,
+          "model_total_kmps": 7.918642004220619,
+          "abs_error_kmps": 2.1310420042206184,
+          "rel_error_pct": 36.82082390318298
+        },
+        {
+          "name": "N20",
+          "n_targets": 20,
+          "paper_total_kmps": 6.9614,
+          "model_total_kmps": 10.634773518577019,
+          "abs_error_kmps": 3.6733735185770184,
+          "rel_error_pct": 52.767740951202605
+        }
+      ],
+      "sum_abs_error_kmps": 6.411434097746679,
+      "max_abs_error_kmps": 3.6733735185770184
+    },
+    {
+      "experiment": "variant_eq18_plus_dp_t2",
+      "notes": "Alternative Eq(18)-style trans_time=(k+xi/360)T, xi from current dp, leg_time=t2",
+      "scenario_results": [
+        {
+          "name": "N10",
+          "n_targets": 10,
+          "paper_total_kmps": 5.2672,
+          "model_total_kmps": 6.144899642409394,
+          "abs_error_kmps": 0.8776996424093939,
+          "rel_error_pct": 16.6634956411261
+        },
+        {
+          "name": "N15",
+          "n_targets": 15,
+          "paper_total_kmps": 5.7876,
+          "model_total_kmps": 8.190177596655209,
+          "abs_error_kmps": 2.4025775966552088,
+          "rel_error_pct": 41.5125025339555
+        },
+        {
+          "name": "N20",
+          "n_targets": 20,
+          "paper_total_kmps": 6.9614,
+          "model_total_kmps": 10.479061606531147,
+          "abs_error_kmps": 3.5176616065311466,
+          "rel_error_pct": 50.53095076466151
+        }
+      ],
+      "sum_abs_error_kmps": 6.797938845595749,
+      "max_abs_error_kmps": 3.5176616065311466
+    }
+  ],
+  "top_by_sum_abs_error": [
+    "current_kphase10",
+    "custom_current_leg_time_t1_plus_t2",
+    "baseline_current_kphase3",
+    "variant_eq18_plus_geo_t2",
+    "variant_eq18_plus_geo_t1_plus_t2",
+    "variant_eq18_plus_dp_t2"
+  ],
+  "kphase_sweep": [
+    {
+      "kphase": 1,
+      "n10_kmps": 6.382006996238086,
+      "n15_kmps": 10.269100653203408,
+      "n20_kmps": 12.605991823610484,
+      "sum_abs_error_kmps": 11.240899473051979
+    },
+    {
+      "kphase": 2,
+      "n10_kmps": 6.3217906297950766,
+      "n15_kmps": 10.019803970332944,
+      "n20_kmps": 12.111805467118073,
+      "sum_abs_error_kmps": 10.437200067246092
+    },
+    {
+      "kphase": 3,
+      "n10_kmps": 5.4225587022345625,
+      "n15_kmps": 7.710761416208953,
+      "n20_kmps": 9.290532304588318,
+      "sum_abs_error_kmps": 4.407652423031833
+    },
+    {
+      "kphase": 4,
+      "n10_kmps": 5.1022596639642845,
+      "n15_kmps": 6.805943510965548,
+      "n20_kmps": 8.121404891923103,
+      "sum_abs_error_kmps": 2.3432887389243655
+    },
+    {
+      "kphase": 5,
+      "n10_kmps": 4.940889165785857,
+      "n15_kmps": 6.332249512473731,
+      "n20_kmps": 7.491309317129481,
+      "sum_abs_error_kmps": 1.4008696638173541
+    },
+    {
+      "kphase": 6,
+      "n10_kmps": 4.844437992432966,
+      "n15_kmps": 6.0438799290476934,
+      "n20_kmps": 7.101333308834462,
+      "sum_abs_error_kmps": 0.818975245449189
+    },
+    {
+      "kphase": 7,
+      "n10_kmps": 4.780532333114931,
+      "n15_kmps": 5.8510054875632305,
+      "n20_kmps": 6.838004733055969,
+      "sum_abs_error_kmps": 0.6734684213923305
+    },
+    {
+      "kphase": 8,
+      "n10_kmps": 4.7351665846736335,
+      "n15_kmps": 5.713402257755331,
+      "n20_kmps": 6.649143366423194,
+      "sum_abs_error_kmps": 0.9184877911478422
+    },
+    {
+      "kphase": 9,
+      "n10_kmps": 4.701332175052827,
+      "n15_kmps": 5.610506387213068,
+      "n20_kmps": 6.507549391878788,
+      "sum_abs_error_kmps": 1.1968120458553173
+    },
+    {
+      "kphase": 10,
+      "n10_kmps": 4.675145564398571,
+      "n15_kmps": 5.530764688049428,
+      "n20_kmps": 6.397719438290382,
+      "sum_abs_error_kmps": 1.4125703092616195
+    }
+  ],
+  "best_kphase_by_sum_abs_error": 7
+}

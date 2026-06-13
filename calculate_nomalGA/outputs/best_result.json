@@ -1,0 +1,120 @@
+{
+  "ga_config": {
+    "population_size": 64,
+    "generations": 300,
+    "restarts": 3,
+    "elite_size": 4,
+    "tournament_size": 3,
+    "crossover_rate": 0.9,
+    "mutation_rate": 0.2,
+    "seed": 42
+  },
+  "eval_config": {
+    "kphase": 3,
+    "t_service": 0.0,
+    "propagation_mode": "two_body",
+    "sequence_base": "one"
+  },
+  "best_run": {
+    "restart_index": 0,
+    "seed": 42,
+    "best_generation": 18,
+    "best_sequence": [
+      4,
+      7,
+      9,
+      2,
+      3,
+      5,
+      8,
+      10,
+      1,
+      6
+    ],
+    "best_total_dv_mps": 5374.890143060805,
+    "best_total_dv_kmps": 5.374890143060805,
+    "best_total_time_s": 2277521.06327449,
+    "mission_legs_count": 11,
+    "return_leg_dv_mps": 439.13263403965664,
+    "return_leg_time_s": 172327.9810591918,
+    "generations": 300,
+    "population_size": 64
+  },
+  "runs": [
+    {
+      "restart_index": 0,
+      "seed": 42,
+      "best_generation": 18,
+      "best_sequence": [
+        4,
+        7,
+        9,
+        2,
+        3,
+        5,
+        8,
+        10,
+        1,
+        6
+      ],
+      "best_total_dv_mps": 5374.890143060805,
+      "best_total_dv_kmps": 5.374890143060805,
+      "best_total_time_s": 2277521.06327449,
+      "mission_legs_count": 11,
+      "return_leg_dv_mps": 439.13263403965664,
+      "return_leg_time_s": 172327.9810591918,
+      "generations": 300,
+      "population_size": 64
+    },
+    {
+      "restart_index": 1,
+      "seed": 43,
+      "best_generation": 31,
+      "best_sequence": [
+        4,
+        7,
+        9,
+        2,
+        3,
+        5,
+        8,
+        10,
+        1,
+        6
+      ],
+      "best_total_dv_mps": 5374.890143060805,
+      "best_total_dv_kmps": 5.374890143060805,
+      "best_total_time_s": 2277521.06327449,
+      "mission_legs_count": 11,
+      "return_leg_dv_mps": 439.13263403965664,
+      "return_leg_time_s": 172327.9810591918,
+      "generations": 300,
+      "population_size": 64
+    },
+    {
+      "restart_index": 2,
+      "seed": 44,
+      "best_generation": 17,
+      "best_sequence": [
+        6,
+        1,
+        10,
+        7,
+        9,
+        8,
+        5,
+        3,
+        2,
+        4
+      ],
+      "best_total_dv_mps": 5721.353511486269,
+      "best_total_dv_kmps": 5.721353511486269,
+      "best_total_time_s": 2260090.087990352,
+      "mission_legs_count": 11,
+      "return_leg_dv_mps": 132.49641532235376,
+      "return_leg_time_s": 258491.9715887875,
+      "generations": 300,
+      "population_size": 64
+    }
+  ]
+}

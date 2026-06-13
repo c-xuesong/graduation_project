@@ -1,0 +1,40 @@
+{
+  "variant": "discrete",
+  "init_ckpt": "lga/algorithms/population_based/2023_04_lga_v4.pkl",
+  "save_dir": "train/outputs",
+  "run_name": "smoke_discrete",
+  "seed": 42,
+  "outer_iterations": 3,
+  "es_population": 8,
+  "sigma": 0.02,
+  "learning_rate": 0.01,
+  "tasks_per_iteration": 4,
+  "validation_tasks": 4,
+  "validate_every": 1,
+  "checkpoint_every": 1,
+  "mission_eval": {
+    "kphase": 3,
+    "t_service": 0.0,
+    "propagation_mode": "two_body",
+    "sequence_base": "one"
+  },
+  "inner_rollout": {
+    "population_size": 64,
+    "generations": 10,
+    "restarts": 1
+  },
+  "task_distribution": {
+    "target_choices": [
+      10,
+      20
+    ],
+    "target_choice_probs": [
+      0.5,
+      0.5
+    ],
+    "inc_perturb_deg": 0.15,
+    "raan_perturb_deg": 1.5,
+    "ta_perturb_deg": 1.5,
+    "validation_seed_offset": 10000
+  }
+}

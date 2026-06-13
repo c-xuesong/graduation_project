@@ -1,0 +1,85 @@
+{
+  "lga_config": {
+    "population_size": 16,
+    "generations": 3,
+    "restarts": 1,
+    "seed": 123,
+    "params_path": "lga/algorithms/population_based/2023_04_lga_v4.pkl"
+  },
+  "eval_config": {
+    "kphase": 3,
+    "t_service": 0.0,
+    "propagation_mode": "two_body",
+    "sequence_base": "one"
+  },
+  "best_run": {
+    "restart_index": 0,
+    "seed": 123,
+    "best_sequence": [
+      14,
+      16,
+      8,
+      18,
+      12,
+      13,
+      10,
+      1,
+      19,
+      15,
+      2,
+      3,
+      5,
+      17,
+      6,
+      11,
+      9,
+      4,
+      20,
+      7
+    ],
+    "best_total_dv_mps": 13707.83682403376,
+    "best_total_dv_kmps": 13.70783682403376,
+    "best_total_time_s": 6430771.885584911,
+    "mission_legs_count": 21,
+    "return_leg_dv_mps": 341.9894969551152,
+    "return_leg_time_s": 258491.9715887881,
+    "generations": 3,
+    "population_size": 16
+  },
+  "runs": [
+    {
+      "restart_index": 0,
+      "seed": 123,
+      "best_sequence": [
+        14,
+        16,
+        8,
+        18,
+        12,
+        13,
+        10,
+        1,
+        19,
+        15,
+        2,
+        3,
+        5,
+        17,
+        6,
+        11,
+        9,
+        4,
+        20,
+        7
+      ],
+      "best_total_dv_mps": 13707.83682403376,
+      "best_total_dv_kmps": 13.70783682403376,
+      "best_total_time_s": 6430771.885584911,
+      "mission_legs_count": 21,
+      "return_leg_dv_mps": 341.9894969551152,
+      "return_leg_time_s": 258491.9715887881,
+      "generations": 3,
+      "population_size": 16
+    }
+  ]
+}

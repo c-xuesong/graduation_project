@@ -1,0 +1,195 @@
+{
+  "assumptions": {
+    "single_leg_engine": "tool_cal.noncoplanar_transfer (unchanged)",
+    "state_update": "Eq(26)/(27)-inspired cumulative anomaly recursion",
+    "note": "Prototype only; no change to existing production modules."
+  },
+  "best_mode": "target",
+  "best_effective_kphase": 6,
+  "best_sum_abs_error_kmps": 0.2686776955292842,
+  "best_results": [
+    {
+      "name": "N10",
+      "n_targets": 10,
+      "paper_total_kmps": 5.2672,
+      "model_total_kmps": 5.118322546754499,
+      "abs_error_kmps": 0.14887745324550128
+    },
+    {
+      "name": "N15",
+      "n_targets": 15,
+      "paper_total_kmps": 5.7876,
+      "model_total_kmps": 5.817921956435687,
+      "abs_error_kmps": 0.030321956435686914
+    },
+    {
+      "name": "N20",
+      "n_targets": 20,
+      "paper_total_kmps": 6.9614,
+      "model_total_kmps": 6.871921714151904,
+      "abs_error_kmps": 0.08947828584809603
+    }
+  ],
+  "sweep": [
+    {
+      "service_theta_mode": "target",
+      "effective_kphase": 1,
+      "n10_kmps": 9.483908726447293,
+      "n15_kmps": 12.765315416841805,
+      "n20_kmps": 15.00813150989098,
+      "sum_abs_error_kmps": 19.241155653180076
+    },
+    {
+      "service_theta_mode": "target",
+      "effective_kphase": 2,
+      "n10_kmps": 7.214033033409973,
+      "n15_kmps": 9.048415086513371,
+      "n20_kmps": 11.175303676996633,
+      "sum_abs_error_kmps": 9.421551796919976
+    },
+    {
+      "service_theta_mode": "target",
+      "effective_kphase": 3,
+      "n10_kmps": 6.008275142041142,
+      "n15_kmps": 7.154760298386742,
+      "n20_kmps": 8.734429262658134,
+      "sum_abs_error_kmps": 3.8812647030860177
+    },
+    {
+      "service_theta_mode": "target",
+      "effective_kphase": 4,
+      "n10_kmps": 5.5290661957374185,
+      "n15_kmps": 6.42620792109229,
+      "n20_kmps": 7.737710198680103,
+      "sum_abs_error_kmps": 1.6767843155098117
+    },
+    {
+      "service_theta_mode": "target",
+      "effective_kphase": 5,
+      "n10_kmps": 5.2749275012665695,
+      "n15_kmps": 6.047661462825916,
+      "n20_kmps": 7.202699965522294,
+      "sum_abs_error_kmps": 0.5090889296147791
+    },
+    {
+      "service_theta_mode": "target",
+      "effective_kphase": 6,
+      "n10_kmps": 5.118322546754499,
+      "n15_kmps": 5.817921956435687,
+      "n20_kmps": 6.871921714151904,
+      "sum_abs_error_kmps": 0.2686776955292842
+    },
+    {
+      "service_theta_mode": "target",
+      "effective_kphase": 7,
+      "n10_kmps": 5.012423221064125,
+      "n15_kmps": 5.664410651713286,
+      "n20_kmps": 6.64853115982611,
+      "sum_abs_error_kmps": 0.6908349673964791
+    },
+    {
+      "service_theta_mode": "target",
+      "effective_kphase": 8,
+      "n10_kmps": 4.9361392585885335,
+      "n15_kmps": 5.554883403571611,
+      "n20_kmps": 6.488195747583535,
+      "sum_abs_error_kmps": 1.036981590256321
+    },
+    {
+      "service_theta_mode": "target",
+      "effective_kphase": 9,
+      "n10_kmps": 4.8786158983678485,
+      "n15_kmps": 5.472935404192503,
+      "n20_kmps": 6.367865342483798,
+      "sum_abs_error_kmps": 1.296783354955851
+    },
+    {
+      "service_theta_mode": "target",
+      "effective_kphase": 10,
+      "n10_kmps": 4.833711037079011,
+      "n15_kmps": 5.4093768193060425,
+      "n20_kmps": 6.274421447304494,
+      "sum_abs_error_kmps": 1.4986906963104527
+    },
+    {
+      "service_theta_mode": "phi2",
+      "effective_kphase": 1,
+      "n10_kmps": 6.660292578043725,
+      "n15_kmps": 11.237413446561856,
+      "n20_kmps": 13.981522974167195,
+      "sum_abs_error_kmps": 13.863028998772776
+    },
+    {
+      "service_theta_mode": "phi2",
+      "effective_kphase": 2,
+      "n10_kmps": 6.600076211600715,
+      "n15_kmps": 9.279626537894096,
+      "n20_kmps": 10.6228452232071,
+      "sum_abs_error_kmps": 8.48634797270191
+    },
+    {
+      "service_theta_mode": "phi2",
+      "effective_kphase": 3,
+      "n10_kmps": 5.562362000571884,
+      "n15_kmps": 7.26873493004263,
+      "n20_kmps": 8.406983510423224,
+      "sum_abs_error_kmps": 3.2218804410377375
+    },
+    {
+      "service_theta_mode": "phi2",
+      "effective_kphase": 4,
+      "n10_kmps": 5.194591961188632,
+      "n15_kmps": 6.497343333446831,
+      "n20_kmps": 7.505307511648722,
+      "sum_abs_error_kmps": 1.3262588839069203
+    },
+    {
+      "service_theta_mode": "phi2",
+      "effective_kphase": 5,
+      "n10_kmps": 5.009618161764705,
+      "n15_kmps": 6.097110626036671,
+      "n20_kmps": 7.023648396504437,
+      "sum_abs_error_kmps": 0.6293408607764022
+    },
+    {
+      "service_theta_mode": "phi2",
+      "effective_kphase": 6,
+      "n10_kmps": 4.899117020167305,
+      "n15_kmps": 5.85464199243392,
+      "n20_kmps": 6.727089379273103,
+      "sum_abs_error_kmps": 0.6694355929935121
+    },
+    {
+      "service_theta_mode": "phi2",
+      "effective_kphase": 7,
+      "n10_kmps": 4.825909532632325,
+      "n15_kmps": 5.692965640770745,
+      "n20_kmps": 6.527475040052434,
+      "sum_abs_error_kmps": 0.9698497865444962
+    },
+    {
+      "service_theta_mode": "phi2",
+      "effective_kphase": 8,
+      "n10_kmps": 4.773937393398494,
+      "n15_kmps": 5.577867565448311,
+      "n20_kmps": 6.384584759681209,
+      "sum_abs_error_kmps": 1.2798102814719865
+    },
+    {
+      "service_theta_mode": "phi2",
+      "effective_kphase": 9,
+      "n10_kmps": 4.735171220342861,
+      "n15_kmps": 5.491937964256121,
+      "n20_kmps": 6.277576501550467,
+      "sum_abs_error_kmps": 1.5115143138505518
+    },
+    {
+      "service_theta_mode": "phi2",
+      "effective_kphase": 10,
+      "n10_kmps": 4.705163500251195,
+      "n15_kmps": 5.425427495190392,
+      "n20_kmps": 6.194624390996453,
+      "sum_abs_error_kmps": 1.6909846135619606
+    }
+  ]
+}

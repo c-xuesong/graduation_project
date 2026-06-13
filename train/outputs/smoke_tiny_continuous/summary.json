@@ -1,0 +1,10 @@
+{
+  "run_dir": "train\\outputs\\smoke_tiny_continuous",
+  "best_ckpt": "train\\outputs\\smoke_tiny_continuous\\best_params.pkl",
+  "last_ckpt": "train\\outputs\\smoke_tiny_continuous\\last_params.pkl",
+  "baseline_ckpt": "train\\outputs\\smoke_tiny_continuous\\baseline_params.pkl",
+  "best_val_mean_mps": 16502.27929065187,
+  "baseline_val_mean_mps": 16502.27929065187,
+  "best_iteration": 0,
+  "outer_iterations": 1
+}

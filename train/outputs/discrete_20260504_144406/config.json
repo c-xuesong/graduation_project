@@ -1,0 +1,40 @@
+{
+  "variant": "discrete",
+  "init_ckpt": "lga/algorithms/population_based/2023_04_lga_v4.pkl",
+  "save_dir": "train/outputs",
+  "run_name": "",
+  "seed": 42,
+  "outer_iterations": 200,
+  "es_population": 24,
+  "sigma": 0.02,
+  "learning_rate": 0.01,
+  "tasks_per_iteration": 6,
+  "validation_tasks": 16,
+  "validate_every": 5,
+  "checkpoint_every": 10,
+  "mission_eval": {
+    "kphase": 3,
+    "t_service": 0.0,
+    "propagation_mode": "two_body",
+    "sequence_base": "one"
+  },
+  "inner_rollout": {
+    "population_size": 64,
+    "generations": 60,
+    "restarts": 1
+  },
+  "task_distribution": {
+    "target_choices": [
+      10,
+      20
+    ],
+    "target_choice_probs": [
+      0.5,
+      0.5
+    ],
+    "inc_perturb_deg": 0.15,
+    "raan_perturb_deg": 1.5,
+    "ta_perturb_deg": 1.5,
+    "validation_seed_offset": 10000
+  }
+}

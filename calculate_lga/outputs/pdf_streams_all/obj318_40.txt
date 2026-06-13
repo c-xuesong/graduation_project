@@ -1,0 +1,118 @@
+0 g 0 G
+0 g 0 G
+0 g 0 G
+0 g 0 G
+BT
+/F101 10.25 Tf 141.274 737.005 Td [(T)93(ABLE)-350(VII:)-350(The)-350(comparison)-350(results)-350(of)-350(the)-350(dif)25(ferent)-350(algorithms)-350(for)-350(20)-350(tar)18(gets.)]TJ
+0 g 0 G
+ET
+q
+1 0 0 1 150.753 729.995 cm
+[]0 d 0 J 0.82 w 0 0 m 309.592 0 l S
+Q
+BT
+/F101 6.9738 Tf 156.731 717.023 Td [(Algorithm)]TJ 66.845 3.985 Td [(20)-350(tar)18(gets)-350(\0500,)-350(18)]TJ/F32 4.9813 Tf 47.29 3.006 Td [(\016)]TJ/F101 6.9738 Tf 4.165 -3.006 Td [(\051)-8997(20)-350(tar)18(gets)-350(\0500,)-350(3.6)]TJ/F32 4.9813 Tf 114.1 3.006 Td [(\016)]TJ/F101 6.9738 Tf 4.165 -3.006 Td [(\051)]TJ 39.237 -3.985 Td [(T)35(ime\050s\051)]TJ
+ET
+q
+1 0 0 1 191.768 716.618 cm
+[]0 d 0 J 0.307 w 0 0 m 112.269 0 l S
+Q
+q
+1 0 0 1 309.162 716.618 cm
+[]0 d 0 J 0.307 w 0 0 m 112.269 0 l S
+Q
+BT
+/F101 6.9738 Tf 197.745 707.887 Td [(Min.)-350(Cost\050km/s\051)-1714(A)74(vg.)-350(Cost\050km/s\051)-1715(Min.)-350(Cost\050km/s\051)-1714(A)74(vg.)-350(Cost\050km/s\051)]TJ
+ET
+q
+1 0 0 1 150.753 703.395 cm
+[]0 d 0 J 0.513 w 0 0 m 309.592 0 l S
+Q
+BT
+/F101 6.9738 Tf 166.225 694.561 Td [(GA)-5057(7.1154)-5667(7.3505)-5666(2.6889)-5667(2.7841)-4501(921)]TJ 0.966 -7.97 Td [(TS)-5195(7.3255)-5667(7.4564)-5667(2.6815)-5667(3.0946)-4751(89)]TJ -0.387 -7.97 Td [(SA)-5140(7.1824)-5667(7.3231)-5666(2.7791)-5667(2.9197)-4501(325)]TJ -1.939 -7.97 Td [(PSO)-4862(7.0337)-5667(7.2583)-5666(2.5972)-5667(2.7431)-4501(279)]TJ -0.826 -7.97 Td [(A)40(CO)-4743(7.0853)-5667(7.3456)-5667(2.6514)-5667(2.8453)-4501(151)]TJ 1.604 -7.97 Td [(AM)-4973(7.0722)-5667(7.0722)-5667(2.6820)-5667(3.6820)]TJ/F100 6.9738 Tf 276.064 0 Td [(1)]TJ/F101 6.9738 Tf -280.186 -7.97 Td [(D)40(ARA)]TJ/F100 6.9738 Tf 50.039 0 Td [(6.9614)-5667(6.9614)-5667(2.5709)-5666(2.5709)-5002(1)]TJ
+ET
+q
+1 0 0 1 150.753 642.095 cm
+[]0 d 0 J 0.82 w 0 0 m 309.592 0 l S
+Q
+0 g 0 G
+0 g 0 G
+0 g 0 G
+BT
+/F101 10.25 Tf 129.984 613.813 Td [(T)93(ABLE)-350(VIII:)-350(The)-350(Monte)-350(Carlo)-350(simulation)-350(comparison)-350(results)-350(of)-350(the)-350(ablation)-350(study)65(.)]TJ
+0 g 0 G
+ET
+q
+1 0 0 1 82.605 606.803 cm
+[]0 d 0 J 0.82 w 0 0 m 445.889 0 l S
+Q
+BT
+/F101 6.9738 Tf 124.002 593.83 Td [(Algorithm)]TJ 94.889 3.985 Td [(10)-350(tar)18(gets)-7006(15)-350(tar)18(gets)-5109(20)-350(tar)18(gets)-350(\050)-350(0-18)]TJ/F32 4.9813 Tf 188.118 3.007 Td [(\016)]TJ/F101 6.9738 Tf 4.164 -3.007 Td [(\051)-3085(20)-350(tar)18(gets)-350(\050)-350(0-3.6)]TJ/F32 4.9813 Tf 73.451 3.007 Td [(\016)]TJ/F101 6.9738 Tf 4.165 -3.007 Td [(\051)]TJ 18.622 -3.985 Td [(Scale)]TJ
+ET
+q
+1 0 0 1 194.459 593.426 cm
+[]0 d 0 J 0.307 w 0 0 m 71.618 0 l S
+Q
+q
+1 0 0 1 271.203 593.426 cm
+[]0 d 0 J 0.307 w 0 0 m 71.618 0 l S
+Q
+q
+1 0 0 1 347.946 593.426 cm
+[]0 d 0 J 0.307 w 0 0 m 71.618 0 l S
+Q
+q
+1 0 0 1 424.69 593.426 cm
+[]0 d 0 J 0.307 w 0 0 m 71.618 0 l S
+Q
+BT
+/F101 6.9738 Tf 200.437 584.695 Td [(Cost\050km/s\051)-1714(T)35(ime\050s\051)-1715(Cost\050km/s\051)-1714(T)35(ime\050s\051)-1714(Cost\050km/s\051)-1714(T)35(ime\050s\051)-1715(Cost\050km/s\051)-1714(T)35(ime\050s\051)]TJ
+ET
+q
+1 0 0 1 82.605 580.203 cm
+[]0 d 0 J 0.513 w 0 0 m 445.889 0 l S
+Q
+BT
+/F101 6.9738 Tf 103.165 571.369 Td [(AM)-350(\050baseline)-350(algorithm\051)-4653(5.2522)-3627(20)-3627(6.5811)-3627(36)-3628(7.8045)-3627(57)-3627(3.0218)-3628(57)-2862(1000)]TJ -14.583 -7.97 Td [(D)40(ARA\050without)-350(data)-350(augmentation\051)-2562(5.2534)-3627(20)-3627(6.5774)-3628(36)-3627(7.7950)-3627(57)-3627(3.0186)-3628(57)-2862(1000)]TJ 14.523 -7.97 Td [(D)40(ARA\050without)-350(GB)-350(loss\051)-4644(5.2487)-3628(20)-3627(6.5782)-3627(36)-3627(7.7979)-3628(57)-3627(3.0029)-3627(57)-2863(1000)]TJ 25.688 -7.97 Td [(D)40(ARA)]TJ/F100 6.9738 Tf 77.554 0 Td [(5.2430)]TJ/F101 6.9738 Tf 44.474 0 Td [(20)]TJ/F100 6.9738 Tf 32.27 0 Td [(6.5743)]TJ/F101 6.9738 Tf 44.473 0 Td [(36)]TJ/F100 6.9738 Tf 32.27 0 Td [(7.7886)]TJ/F101 6.9738 Tf 44.474 0 Td [(57)]TJ/F100 6.9738 Tf 32.269 0 Td [(2.9642)]TJ/F101 6.9738 Tf 44.474 0 Td [(57)-2863(1000)]TJ
+ET
+q
+1 0 0 1 82.605 542.813 cm
+[]0 d 0 J 0.82 w 0 0 m 445.889 0 l S
+Q
+0 g 0 G
+0 g 0 G
+1 0 0 1 61.689 342.672 cm
+q
+.5693 0 0 .5693 0 0 cm
+q
+1 0 0 1 0 0 cm
+/Im11 Do
+Q
+Q
+0 g 0 G
+1 0 0 1 -61.689 -342.672 cm
+BT
+/F101 10.25 Tf 61.689 331.272 Td [(Fig.)-485(9:)-485(Box)-485(plot)-485(of)-485(optimization)-485(results)-485(from)-485(dif)25(ferent)]TJ 0 -12 Td [(algorithms)-347(for)-347(20)-348(tar)18(gets)-347(with)-347(inclination)-347(in)-348(the)-347(range)-347(of)]TJ 0 -12 Td [(\0500,)-350(18)]TJ/F33 6.9738 Tf 24.938 3.615 Td [(\016)]TJ/F101 10.25 Tf 4.58 -3.615 Td [(\051.)]TJ
+0 g 0 G
+0 g 0 G
+ -29.518 -42.55 Td [(paper)55(.)-475(Both)-475(the)-475(data)-476(augmentation)-475(design)-475(and)-475(the)-475(loss)]TJ 0 -12 Td [(function)-509(design)-509(are)-509(additionally)-508(incorporated)-509(based)-509(on)]TJ 0 -12 Td [(it.)-446(Therefore,)-446(by)-446(separately)-446(comparing)-446(the)-446(AM,)-446(D)40(ARA)]TJ 0 -12 Td [(\050without)-423(data)-422(augmentation\051,)-423(D)40(ARA)-422(\050without)-423(GB)-422(loss\051,)]TJ 0 -12 Td [(and)-266(D)40(ARA,)-267(it)-266(can)-267(play)-266(the)-267(role)-266(of)-266(an)-267(ablation)-266(e)15(xperiment,)]TJ 0 -12 Td [(further)-292(illustrating)-293(the)-292(ef)25(fecti)25(v)15(eness)-292(and)-293(inno)15(v)25(ati)25(v)15(eness)-292(of)]TJ 0 -12 Td [(the)-339(main)-338(contrib)20(utions)-339(of)-339(this)-338(paper)55(.)-339(Since)-339(our)-338(algorithm)]TJ 0 -12 Td [(performs)-380(data)-381(augmentation)-380(on)-381(the)-380(initial)-381(dataset)-380(during)]TJ 0 -12 Td [(the)-328(training)-327(process,)-328(the)-328(data)-327(v)20(olume)-328(is)-328(e)15(xpanded)-327(to)-328(four)]TJ 0 -12 Td [(times)-485(the)-486(original)-485(size.)-486(In)-485(order)-486(to)-485(ensure)-486(the)-485(f)10(airness)]TJ 0 -12 Td [(of)-361(the)-360(comparison,)-361(when)-361(training)-360(the)-361(AM)-361(algorithm,)-360(the)]TJ 0 -12 Td [(data)-373(in)-374(the)-373(dataset)-374(is)-373(e)15(xpanded)-373(to)-374(four)-373(times)-374(by)-373(random)]TJ 0 -12 Td [(sampling,)-406(and)-406(all)-406(algorithms)-406(are)-405(trained)-406(for)-406(100)-406(epochs)]TJ 0 -12 Td [(each,)-424(a)1(nd)-424(the)-424(\002nal)-423(results)-424(are)-423(compared.)-424(Analyzing)-423(the)]TJ 0 -12 Td [(e)15(xperimental)-526(results,)-526(we)-526(can)-526(see)-526(that)-526(our)-526(method)-526(can)]TJ 0 -12 Td [(achie)25(v)15(e)-251(a)-252(s)1(maller)-252(total)-251(speed)-251(increment)-251(than)-252(the)-251(AM)-251(algo-)]TJ 0 -12 Td [(rithm.)-292(And)-292(after)-292(incorporating)-293(the)-292(tw)10(o)-292(parts)-292(of)-292(inno)15(v)25(ati)25(v)15(e)]TJ 0 -12 Td [(designs)-514(respecti)25(v)15(ely)65(,)-515(in)-514(most)-515(cases,)-514(it)-515(outperforms)-514(the)]TJ 251.058 454.29 Td [(AM)-392(algorithm.)-392(Moreo)15(v)15(er)40(,)-392(in)-392(the)-392(\002nal)-392(D)40(ARA)-392(algorithm,)]TJ 0 -12 Td [(it)-390(can)-390(achie)25(v)15(e)-390(superior)-390(results)-390(in)-390(all)-390(cases.)-390(This)-390(directly)]TJ 0 -12 Td [(re\003ects)-452(the)-453(ef)25(fecti)25(v)15(eness)-452(of)-453(the)-452(design)-452(in)-453(Section)]TJ
+0 0 1 rg 0 0 1 RG
+ [-452(III)]TJ
+0 g 0 G
+ [(-)]TJ
+0 0 1 rg 0 0 1 RG
+ [(C)]TJ
+0 g 0 G
+ 0 -12 Td [(and)-350(Section)]TJ
+0 0 1 rg 0 0 1 RG
+ [-350(III)]TJ
+0 g 0 G
+ [(-)]TJ
+0 0 1 rg 0 0 1 RG
+ [(D)]TJ
+0 g 0 G
+ [(.)]TJ 14.944 -12 Td [(The)-380(adaptability)-380(of)-379(the)-380(algorithm)-380(in)-380(this)-379(paper)-380(when)]TJ -14.944 -12 Td [(dealing)-274(with)-275(comple)15(x)-274(tasks)-275(is)-274(mainly)-275(re\003ected)-274(in)-275(the)-274(\003e)15(x-)]TJ 0 -12 Td [(ible)-296(select)1(ion)-296(of)-296(the)-295(tar)18(gets)-296(for)-295(rendezv)20(ous.)-296(Ho)25(we)25(v)15(er)40(,)-295(this)]TJ 0 -12 Td [(algorithm)-368(also)-369(has)-368(certain)-369(limitations.)-368(When)-369(the)-368(number)]TJ 0 -12 Td [(of)-369(uncertain)-369(tar)18(gets)-369(is)-369(e)15(xcessi)25(v)15(e,)-369(or)-369(there)-369(is)-369(a)-369(signi\002cant)]TJ 0 -12 Td [(dif)25(ference)-374(between)-374(the)-374(tar)18(get)-374(orbital)-373(distrib)20(ution)-374(and)-374(the)]TJ 0 -12 Td [(dataset)-296(\050for)-297(e)15(xample,)-296(the)-297(tar)18(gets)-296(are)-297(located)-296(in)-297(lo)25(w)-296(orbits,)]TJ 0 -12 Td [(while)-531(the)-530(training)-531(set)-531(mainly)-530(focuses)-531(on)-531(high)-530(orbits\051,)]TJ 0 -12 Td [(it)-445(is)-445(dif)25(\002cult)-445(for)-445(the)-445(algorithm)-445(in)-444(this)-445(paper)-445(to)-445(achie)25(v)15(e)]TJ 0 -12 Td [(satisf)10(actory)-371(results.)-372(Among)-371(the)-371(considered)-372(solutions,)-371(the)]TJ 0 -12 Td [(most)-421(straightforw)10(ard)-422(approach)-421(is)-422(to)-421(train)-422(multiple)-421(DRL)]TJ 0 -12 Td [(models)-289(and)-289(switch)-289(between)-289(dif)25(ferent)-289(models)-289(according)-289(to)]TJ 0 -12 Td [(the)-382(actual)-382(situation)-382(of)-382(the)-382(tar)18(gets.)-382(Ho)25(we)25(v)15(er)40(,)-382(e)25(v)15(en)-382(in)-382(this)]TJ 0 -12 Td [(w)10(ay)65(,)-243(it)-242(is)-243(still)-242(impossible)-243(to)-242(co)15(v)14(er)-242(all)-243(situations.)-242(Therefore,)]TJ 0 -12 Td [(in)-358(subsequent)-357(research,)-358(it)-357(is)-358(necessary)-357(to)-358(incorporate)-357(the)]TJ 0 -12 Td [(f)10(actor)-338(of)-338(uncertainty)-337(into)-338(the)-338(model)-338(for)-337(consideration,)-338(so)]TJ 0 -12 Td [(as)-347(to)-347(better)-346(meet)-347(the)-347(di)25(v)15(erse)-347(needs)-347(of)-346(practical)-347(missions.)]TJ/F99 9.9626 Tf 0 -29.309 Td [(V)125(.)-800(CONCLUSION)]TJ/F101 10.25 Tf 14.944 -16.981 Td [(This)-371(paper)-371(proposes)-371(a)-371(high-orbit)-371(satellite)-371(rendezv)20(ous)]TJ -14.944 -12 Td [(mission)-422(planning)-421(algorithm)-422(D)40(ARA)-421(based)-422(on)-422(DRL.)-421(The)]TJ 0 -12 Td [(attention)-532(netw)10(ork)-533(is)-532(used)-532(to)-532(b)20(uild)-533(the)-532(neural)-532(netw)10(ork)]TJ 0 -12 Td [(model.)-513(Data)-514(augmentation)-513(method)-513(for)-514(dynamic)-513(unbal-)]TJ 0 -12 Td [(anced)-472(parameters)-472(is)-472(design)-472(to)-472(address)-472(the)-472(training)-472(dif-)]TJ 0 -12 Td [(\002culties)-587(caused)-587(by)-588(the)-587(time-v)25(arying)-587(characteristics)-587(of)]TJ 0 -12 Td [(tar)18(gets')-260(locations.)-261(W)80(e)-260(also)-261(design)-260(the)-261(GB)-260(Loss)-261(function)-260(to)]TJ 0 -12 Td [(impro)15(v)15(e)-283(the)-283(neural)-283(netw)10(ork)-283(training)-282(ef)25(fect.)-283(The)-283(algorithm)]TJ 0 -12 Td [(is)-448(constructed)-448(using)-448(the)-448(REINFORCE)-448(algorithm.)-448(Com-)]TJ 0 -12 Td [(pared)-261(with)-261(e)15(xisting)-261(meta-heuristic)-261(algorithms,)-261(it)-261(has)-261(f)10(aster)]TJ 0 -12 Td [(speed)-391(and)-391(accurac)15(y)-391(\050less)-391(speed)-391(increment)-391(during)-391(orbital)]TJ 0 -12 Td [(transfer\051,)-620(especially)-621(in)-620(terms)-620(of)-621(speed,)-620(reinforcement)]TJ 0 -12 Td [(learning)-531(algorithms)-531(use)-532(the)-531(trained)-531(models)-531(to)-531(directly)]TJ 0 -12 Td [(predict)-525(rendezv)20(ous)-524(sequences)-525(for)-524(multiple)-525(input)-524(tar)18(get)]TJ 0 -12 Td [(spacecraft,)-588(achie)25(ving)-588(end-to-end)-588(solutions)-587(without)-588(the)]TJ
+0 g 0 G
+/F101 8.2192 Tf -251.058 -23.91 Td [(14)-10562(IEEE)-350(TRANSA)40(CTIONS)-350(ON)-350(AER)40(OSP)92(A)40(CE)-350(AND)-350(ELECTR)40(ONIC)-350(SYSTEMS)-1199(V)40(OL.)-350(XX,)-350(No.)-350(XX)-1198(XXXXX)-350(2025)]TJ
+0 g 0 G
+ET

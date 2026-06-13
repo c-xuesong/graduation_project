@@ -1,0 +1,113 @@
+{
+  "lga_config": {
+    "population_size": 64,
+    "generations": 300,
+    "restarts": 3,
+    "seed": 42,
+    "params_path": "lga/algorithms/population_based/2023_04_lga_v4.pkl"
+  },
+  "eval_config": {
+    "kphase": 3,
+    "t_service": 0.0,
+    "propagation_mode": "two_body",
+    "sequence_base": "one"
+  },
+  "best_run": {
+    "restart_index": 2,
+    "seed": 44,
+    "best_sequence": [
+      9,
+      2,
+      3,
+      5,
+      8,
+      10,
+      7,
+      4,
+      6,
+      1
+    ],
+    "best_total_dv_mps": 5754.997241642906,
+    "best_total_dv_kmps": 5.754997241642906,
+    "best_total_time_s": 2280347.2421638607,
+    "mission_legs_count": 11,
+    "return_leg_dv_mps": 277.1974188510295,
+    "return_leg_time_s": 172327.98105919192,
+    "generations": 300,
+    "population_size": 64
+  },
+  "runs": [
+    {
+      "restart_index": 0,
+      "seed": 42,
+      "best_sequence": [
+        2,
+        5,
+        3,
+        9,
+        8,
+        7,
+        10,
+        4,
+        6,
+        1
+      ],
+      "best_total_dv_mps": 6128.846259340274,
+      "best_total_dv_kmps": 6.128846259340274,
+      "best_total_time_s": 2280347.2421638602,
+      "mission_legs_count": 11,
+      "return_leg_dv_mps": 277.1974188510294,
+      "return_leg_time_s": 172327.98105919175,
+      "generations": 300,
+      "population_size": 64
+    },
+    {
+      "restart_index": 1,
+      "seed": 43,
+      "best_sequence": [
+        10,
+        7,
+        9,
+        8,
+        3,
+        5,
+        2,
+        4,
+        1,
+        6
+      ],
+      "best_total_dv_mps": 6100.0709456776995,
+      "best_total_dv_kmps": 6.100070945677699,
+      "best_total_time_s": 2277521.0632744897,
+      "mission_legs_count": 11,
+      "return_leg_dv_mps": 439.1326340396569,
+      "return_leg_time_s": 172327.98105919175,
+      "generations": 300,
+      "population_size": 64
+    },
+    {
+      "restart_index": 2,
+      "seed": 44,
+      "best_sequence": [
+        9,
+        2,
+        3,
+        5,
+        8,
+        10,
+        7,
+        4,
+        6,
+        1
+      ],
+      "best_total_dv_mps": 5754.997241642906,
+      "best_total_dv_kmps": 5.754997241642906,
+      "best_total_time_s": 2280347.2421638607,
+      "mission_legs_count": 11,
+      "return_leg_dv_mps": 277.1974188510295,
+      "return_leg_time_s": 172327.98105919192,
+      "generations": 300,
+      "population_size": 64
+    }
+  ]
+}

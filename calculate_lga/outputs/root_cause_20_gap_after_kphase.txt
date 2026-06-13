@@ -1,0 +1,17 @@
+20-target gap follow-up (after kphase wiring)
+
+N10: paper=5.2672, model=5.422559, abs_err=0.155359
+N15: paper=5.7876, model=7.710761, abs_err=1.923161
+N20: paper=6.9614, model=9.290532, abs_err=2.329132
+
+Observed:
+- kphase is now numerically effective, but N15/N20 still have large residual gaps.
+- The residual is not caused by return leg (return contribution is small).
+
+Strong indicators of model-form mismatch with paper equations:
+- Paper Eq.(18) explicitly uses kphase in phasing-orbit semi-major-axis formula a_p.
+- Paper Eq.(26)/(27) updates subsequent-target phasing by accumulated angle terms (xi1 + xi2).
+- Current sequence_mission uses generic two-body propagation per leg time and does not implement Eq.(26)/(27) angle recursion.
+
+Implication:
+- Remaining gap for 20 targets is likely from evaluator dynamics mismatch, not optimizer quality.

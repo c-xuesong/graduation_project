@@ -1,0 +1,103 @@
+0 g 0 G
+0 g 0 G
+0 g 0 G
+BT
+/F101 10.25 Tf 61.689 745.886 Td [([39])]TJ
+0 g 0 G
+ [-500(L.)-235(J.)-235(Friesen,)-235(A.)-235(A.)-235(Jackson)-236(IV)129(,)-235(H.)-235(A.)-235(Zook,)-235(and)-235(D.)-235(J.)]TJ 22.201 -12 Td [(K)25(essler)40(,)-311(\223Analysis)-312(of)-311(orbital)-311(perturbations)-312(acting)-311(on)]TJ 0 -12 Td [(objects)-396(in)-395(orbits)-396(near)-395(geosynchronous)-396(Earth)-395(orbit,)70(\224)]TJ/F103 10.25 Tf 0 -12 Td [(J)25(ournal)-381(of)-382(Geophysical)-381(Resear)37(c)15(h:)-381(Planets)]TJ/F101 10.25 Tf 178.252 0 Td [(,)-381(v)20(ol.)-382(97,)]TJ -178.252 -12 Td [(no.)-350(E3,)-350(pp.)-350(3845\2263863,)-350(1992.)]TJ
+0 g 0 G
+ -22.201 -12 Td [([40])]TJ
+0 g 0 G
+ [-500(P)111(.)-403(Han,)-403(Y)129(.-N.)-404(Guo,)-403(C.-J.)-403(Li,)-403(H.)-403(Zhi,)-404(and)-403(Y)129(.-Y)129(.)-403(Lv)65(,)]TJ 22.201 -12 Td [(\223Multiple)-355(GEO)-354(satellites)-355(on-orbit)-355(repairing)-354(mission)]TJ 0 -12 Td [(planning)-431(using)-431(lar)18(ge)-430(neighborhood)-431(search-adapti)25(v)15(e)]TJ 0 -12 Td [(genetic)-569(algorithm,)70(\224)]TJ/F103 10.25 Tf 87.517 0 Td [(Advances)-569(in)-568(Space)-569(Resear)37(c)15(h)]TJ/F101 10.25 Tf 126.822 0 Td [(,)]TJ -214.339 -12 Td [(v)20(ol.)-350(70,)-350(no.)-350(2,)-350(pp.)-350(286\226302,)-350(2022.)]TJ
+0 g 0 G
+ -22.201 -12 Td [([41])]TJ
+0 g 0 G
+ [-500(H.)-571(D.)-571(Curtis,)]TJ/F103 10.25 Tf 87.316 0 Td [(Orbital)-571(mec)15(hanics)-571(for)-572(engineering)]TJ -65.115 -12 Td [(students)]TJ/F101 10.25 Tf 33.599 0 Td [(.)-897(Butterw)10(orth-Heinemann,)-319(2019,)-319(ch.)-319(2,)-319(pp.)]TJ -33.599 -12 Td [(38\22639.)]TJ
+0 g 0 G
+ -22.201 -12 Td [([42])]TJ
+0 g 0 G
+ [-500(R.)-240(J.)-239(W)40(illiams,)-240(\223Simple)-240(statistical)-239(gradient-follo)25(wing)]TJ 22.201 -12 Td [(algorithms)-611(for)-611(connectionist)-610(reinforcement)-611(learn-)]TJ 0 -12 Td [(ing,)70(\224)]TJ/F103 10.25 Tf 23.083 0 Td [(Mac)15(hine)-350(learning)]TJ/F101 10.25 Tf 74.035 0 Td [(,)-350(v)20(ol.)-350(8,)-350(pp.)-350(229\226256,)-350(1992.)]TJ
+0 g 0 G
+ -119.319 -12 Td [([43])]TJ
+0 g 0 G
+ [-500(A.)-415(V)111(asw)10(ani,)-416(\223)80(Attention)-415(is)-416(all)-415(you)-416(need,)70(\224)]TJ/F103 10.25 Tf 199.825 0 Td [(Advances)]TJ -177.624 -12 Td [(in)-350(Neur)15(al)-350(Information)-350(Pr)45(ocessing)-350(Systems)]TJ/F101 10.25 Tf 177.159 0 Td [(,)-350(2017.)]TJ
+0 g 0 G
+ -199.36 -12 Td [([44])]TJ
+0 g 0 G
+ [-500(D.)-346(P)111(.)-347(Kingma,)-346(\223)80(Adam:)-347(A)-346(method)-346(for)-347(stochastic)-346(op-)]TJ 22.201 -12 Td [(timization,)70(\224)]TJ/F103 10.25 Tf 51.557 0 Td [(arXiv)-350(pr)37(eprint)-350(arXiv:1412.6980)]TJ/F101 10.25 Tf 132.921 0 Td [(,)-350(2014.)]TJ
+ET
+1 0 0 1 65.547 403.49 cm
+q
+.21791 0 0 .21791 0 0 cm
+q
+1 0 0 1 0 0 cm
+/Fm2 Do
+Q
+Q
+1 0 0 1 -65.547 -403.49 cm
+BT
+/F100 8.2192 Tf 143.769 487.998 Td [(Shuanghong)-447(W)50(u)]TJ/F101 8.2192 Tf 63.588 0 Td [(recei)25(v)15(ed)-412(the)-412(B.S.)-412(de)15(gree)-412(in)]TJ -63.588 -9.962 Td [(automation)-483(and)-483(M.S.)-484(de)15(gree)-483(in)-483(control)-483(engi-)]TJ 0 -9.963 Td [(neering)-513(from)-514(Harbin)-513(Institute)-513(of)-513(T)70(echnology)]TJ 0 -9.962 Td [(\050HIT\051,)-463(in)-463(2019)-463(and)-463(2021,)-463(respecti)25(v)15(ely)65(.)-463(He)-462(is)]TJ 0 -9.963 Td [(currently)-351(pursuing)-351(his)-351(Ph.D.)-351(de)15(gree)-351(at)-351(the)-350(De-)]TJ 0 -9.963 Td [(partment)-394(of)-393(Control)-394(Science)-394(and)-394(E)1(ngineering,)]TJ 0 -9.962 Td [(HIT)74(.)-276(His)-276(current)-276(research)-276(interests)-276(include)-276(mi)1(s-)]TJ 0 -9.963 Td [(sion)-527(planning)-527(in)-527(space,)-527(neural)-527(combinator)1(ial)]TJ 0 -9.963 Td [(optimization)-350(and)-350(reinforcement)-350(learning.)]TJ
+ET
+1 0 0 1 62.754 283.937 cm
+q
+.23407 0 0 .23407 0 0 cm
+q
+1 0 0 1 0 0 cm
+/Fm4 Do
+Q
+Q
+1 0 0 1 -62.754 -283.937 cm
+BT
+/F100 8.2192 Tf 143.769 368.447 Td [(Y)85(anning)-615(Guo)]TJ/F101 8.2192 Tf 54.628 0 Td [(recei)25(v)15(ed)-556(the)-555(M.S.)-556(and)-555(Ph.D.)]TJ -54.628 -9.963 Td [(de)15(grees)-234(in)-233(control)-234(science)-234(and)-234(engineering)-233(from)]TJ 0 -9.963 Td [(the)-615(Harbin)-615(Institute)-615(of)-615(T)70(echnology)65(,)-615(Harbin,)]TJ 0 -9.962 Td [(China,)-642(in)-641(2008)-642(and)-642(2012,)-642(respecti)25(v)15(ely)65(.)-641(He)]TJ 0 -9.963 Td [(is)-481(currently)-481(a)-481(Professor)-481(with)-481(the)-481(Depart)1(ment)]TJ 0 -9.962 Td [(of)-549(Control)-550(Science)-549(and)-549(Engineering,)-549(Harbin)]TJ 0 -9.963 Td [(Institute)-421(of)-421(T)70(echnology)65(,)-421(and)-421(currently)-421(te)1(aches)]TJ 0 -9.963 Td [(and)-547(performs)-548(research)-547(in)-547(the)-548(\002elds)-547(of)-547(deep)]TJ 0 -9.962 Td [(space)-291(e)15(xploration,)-291(satellite)-291(attitude)-291(control,)-291(and)]TJ 0 -9.963 Td [(nonlinear)-350(control.)]TJ
+ET
+1 0 0 1 61.706 164.392 cm
+q
+.06346 0 0 .06346 0 0 cm
+q
+1 0 0 1 0 0 cm
+/Fm6 Do
+Q
+Q
+1 0 0 1 -61.706 -164.392 cm
+BT
+/F100 8.2192 Tf 143.769 248.895 Td [(Chuanjiang)-392(Li)]TJ/F101 8.2192 Tf 55.769 0 Td [(is)-364(currently)-364(a)-365(Professor)-364(in)-364(the)]TJ -55.769 -9.963 Td [(Department)-403(of)-404(Control)-403(Science)-404(and)-403(Engineer)20(-)]TJ 0 -9.962 Td [(ing,)-554(Harbin)-554(Institute)-554(of)-554(T)70(echnology)65(,)-553(Harbin,)]TJ 0 -9.963 Td [(China.)-329(He)-329(recei)25(v)15(ed)-329(the)-329(B.S.)-329(de)15(gree)-329(in)-329(aut)1(oma-)]TJ 0 -9.963 Td [(tion)-295(from)-295(HIT)74(.)-295(He)-295(recei)25(v)15(ed)-295(the)-295(M.S.)-295(and)-295(Ph.D.)]TJ 0 -9.962 Td [(de)15(grees)-234(in)-233(control)-234(science)-234(and)-234(engineering)-233(from)]TJ 0 -9.963 Td [(HIT)-260(in)-261(2003)-260(and)-260(2006,)-261(respecti)25(v)15(ely)65(.)-260(From)-260(2011)]TJ 0 -9.962 Td [(to)-238(2012,)-238(he)-239(w)10(a)1(s)-239(a)-238(visiting)-238(scholar)-238(at)-238(Curtin)-238(Uni-)]TJ 0 -9.963 Td [(v)15(ersity)65(,)-433(W)80(estern)-432(Australia.)-433(In)-432(2014,)-433(he)-433(w)10(as)-432(a)]TJ 0 -9.963 Td [(visiting)-355(scholar)-356(at)-355(Queen')55(s)-355(Uni)25(v)15(ersity)65(,)-356(Belf)11(ast,)]TJ -82.08 -9.962 Td [(U.K.)-326(His)-326(current)-325(research)-326(interests)-326(include)-326(spacecraft)-325(attitude)-326(and)-326(orbit)]TJ 0 -9.963 Td [(control,)-230(optimal)-231(control,)-230(nonlinear)-230(control)-231(and)-230(its)-231(applications,)-230(formation)]TJ 0 -9.963 Td [(\003ying,)-350(and)-350(multi-agent)-350(systems.)]TJ
+ET
+1 0 0 1 314.995 662.701 cm
+q
+1.13486 0 0 1.13486 0 0 cm
+q
+1 0 0 1 0 0 cm
+/Fm8 Do
+Q
+Q
+1 0 0 1 -314.995 -662.701 cm
+BT
+/F100 8.2192 Tf 394.827 747.214 Td [(Guangtao)-442(Ran)]TJ/F101 8.2192 Tf 56.583 0 Td [(\050Member)40(,)-407(IEEE\051)-407(recei)25(v)15(ed)-407(the)]TJ -56.583 -9.963 Td [(Ph.D.)-243(de)15(gree)-243(in)-243(control)-243(science)-243(and)-243(engineering)]TJ 0 -9.963 Td [(from)-471(Harbin)-470(Institute)-471(of)-471(T)70(echnology)65(,)-471(Harbin,)]TJ 0 -9.962 Td [(China)-500(in)-501(2023.)-500(From)-501(2021)-500(to)-501(2022,)-500(he)-501(w)10(as)]TJ 0 -9.963 Td [(a)-444(joint)-443(Ph.D.)-444(student)-444(with)-443(the)-444(Department)-444(of)]TJ 0 -9.962 Td [(Electrical)-410(and)-410(Computer)-410(Engineering,)-411(Uni)25(v)15(er)20(-)]TJ 0 -9.963 Td [(sity)-518(of)-518(Albert)1(a,)-518(Edmonton,)-518(AB,)-518(Canada.)-518(He)]TJ 0 -9.963 Td [(is)-573(currently)-574(an)-573(Assistant)-573(Professor)-573(with)-574(the)]TJ 0 -9.962 Td [(Department)-403(of)-404(Control)-404(Scie)1(nce)-404(and)-404(Engineer)20(-)]TJ 0 -9.963 Td [(ing,)-295(Harbin)-295(Insti)1(tute)-295(of)-295(T)70(echnology)65(,)-295(China.)-295(His)]TJ -82.08 -9.963 Td [(current)-355(research)-355(interests)-355(include)-354(multi-agent)-355(systems,)-355(optimal)-355(control,)]TJ 0 -9.962 Td [(fuzzy)-373(control,)-374(f)10(ault)-373(detection,)-373(netw)10(ork)10(ed)-374(control)-373(systems,)-374(and)-373(security)]TJ 0 -9.963 Td [(control.)-358(Dr)55(.)-357(Ran)-358(has)-357(published)-358(se)25(v)15(eral)-357(papers)-358(in)-357(international)-358(journals,)]TJ 0 -9.963 Td [(including)-350(IEEE)-351(T)35(ransactions)-350(on)-350(Fuzzy)-351(Systems,)-350(IEEE)-351(T)35(ransactions)-350(on)]TJ 0 -9.962 Td [(Control)-427(of)-427(Netw)10(ork)-427(Systems,)-428(IEEE)-427(T)35(ransactions)-427(on)-427(Cybernetics,)-427(and)]TJ 0 -9.963 Td [(etc.)-374(He)-375(is/w)10(as)-374(a)-374(Guest)-374(Editor)-375(for)-374(MA)40(CHINES)-374(and)-375(A)40(CTU)40(A)111(T)18(ORS.)-374(He)]TJ 0 -9.963 Td [(is)-350(a)-350(member)-350(of)-350(IEEE.)]TJ
+ET
+1 0 0 1 313.728 473.415 cm
+q
+.1751 0 0 .1751 0 0 cm
+q
+1 0 0 1 0 0 cm
+/Fm10 Do
+Q
+Q
+1 0 0 1 -313.728 -473.415 cm
+BT
+/F100 8.2192 Tf 394.827 557.924 Td [(Bohui)-490(W)65(ang)]TJ/F101 8.2192 Tf 49.55 0 Td [(is)-449(currently)-449(a)-448(Full)-449(Professor)-449(at)]TJ -49.55 -9.963 Td [(the)-356(School)-356(of)-356(Cyber)-356(Science)-356(and)-356(Engineering,)]TJ 0 -9.963 Td [(Xi'an)-548(Jiaotong)-548(Uni)25(v)15(ersity)65(,)-548(Xi'an,)-548(China.)-548(He)]TJ 0 -9.962 Td [(recei)25(v)15(ed)-412(his)-412(BS)-412(and)-412(MS)-412(de)15(grees)-412(in)-413(computer)]TJ 0 -9.963 Td [(science)-412(a)1(nd)-412(technology)-412(from)-411(Shaanxi)-412(Uni)25(v)15(er)20(-)]TJ 0 -9.963 Td [(sity)-301(of)-301(T)70(echnology)-300(and)-301(Xian)-301(Uni)25(v)15(ersity)-301(of)-301(Sci-)]TJ 0 -9.962 Td [(ence)-341(and)-342(T)70(echnology)65(,)-341(Shaanxi,)-341(China,)-341(in)-342(2009)]TJ 0 -9.963 Td [(and)-295(2012,)-294(respecti)25(v)15(ely)65(,)-295(and)-294(the)-295(Ph.D.)-294(de)15(gree)-295(in)]TJ 0 -9.963 Td [(control)-300(sci)1(ence)-300(and)-300(engineering)-299(from)-300(Shanghai)]TJ 0 -9.962 Td [(Jiao)-284(T)80(ong)-285(Uni)25(v)15(ersity)65(,)-284(Shanghai,)-285(China)-284(in)-285(2016.)]TJ -82.08 -9.963 Td [(He)-319(became)-318(a)-319(lecturer)-318(at)-319(the)-318(School)-319(of)-318(Aerospace)-319(Science)-318(and)-319(T)70(echnol-)]TJ 0 -9.963 Td [(ogy)65(,)-363(Xidian)-362(Uni)25(v)15(ersity)65(,)-362(Xi'an,)-363(China)-362(in)-363(2016.)-362(Since)-363(January)-362(2018,)-363(He)]TJ 0 -9.962 Td [(w)10(ork)10(ed)-311(as)-311(a)-311(full-time)-311(research)-311(staf)25(f)-312(in)-311(the)-311(Department)-311(of)-311(Electrical)-311(and)]TJ 0 -9.963 Td [(Electronic)-386(Engineering,)-386(Nan)15(yang)-386(T)70(echnological)-386(Uni)25(v)15(ersity)65(,)-386(Sing)5(apore.)]TJ 0 -9.962 Td [(His)-370(current)-369(research)-370(interests)-369(include)-370(agents)-370(and)-369(autonomous)-370(systems,)]TJ 0 -9.963 Td [(distrib)20(uted)-451(parameter)-451(systems,)-451(f)10(a)1(ult-tolerant)-451(control,)-451(intelligent)-451(traf)25(\002c)]TJ 0 -9.963 Td [(control,)-527(distrib)20(uted)-527(ener)18(gy)-527(systems,)-527(medical)-527(data)-527(analysis,)-527(AI)-527(algo-)]TJ 0 -9.962 Td [(rithms,)-350(and)-350(c)15(yber)20(-ph)5(ysical)-350(systems.)]TJ 14.944 -9.963 Td [(Dr)55(.)-498(W)80(ang)-499(is/w)10(as)-498(an)-499(Associate)-498(Editor)-499(for)-498(IEEE)-498(T)35(ransactions)-499(on)]TJ -14.944 -9.963 Td [(Aerospace)-558(and)-559(Electronic)-558(Systems,)-558(IEEE)-558(T)35(ransactions)-559(on)-558(Systems,)]TJ 0 -9.962 Td [(Man,)-244(and)-245(Cybernetics:)-244(Systems,)-244(IEEE)-244(Robotics)-244(and)-245(Automation)-244(Letters,)]TJ 0 -9.963 Td [(IEEE)-468(Access,)-468(IET)-468(Information)-468(Security)65(,)-468(IET)-468(Signal)-468(Processing,)-468(IET)]TJ 0 -9.963 Td [(Intelligent)-303(T)35(ransport)-303(Systems,)-303(PLOS)-303(ONE,)-304(ICARCV)129(,)-303(ICRA,)-303(IF)74(A)40(C,)-303(etc.)]TJ 0 -9.962 Td [(He)-500(is)-500(an)-500(acti)25(v)15(e)-500(re)25(vie)25(wer)-501(for)-500(Automatica)-500(and)-500(IEEE)-500(T)35(ransactions)-500(on)]TJ 0 -9.963 Td [(Automatic)-435(Control)-434(\050200+\051.)-435(He)-434(w)10(as)-435(the)-435(recipient)-434(of)-435(the)-434(Publons)-435(Peer)]TJ 0 -9.963 Td [(Re)25(vie)25(w)-352(A)92(w)10(ards)-353(in)-352(2018)-353(and)-352(the)-352(Outstanding)-353(Associate)-352(Editor)-353(of)-352(2019)]TJ 0 -9.962 Td [(for)-453(IEEE)-452(Access.)-452(He)-453(w)10(as)-452(the)-453(recipient)-452(of)-453(Excellent)-452(Doctoral)-453(Thesis)]TJ 0 -9.963 Td [(in)-369(China)-368(Institute)-369(of)-368(Electronics)-369(\0502018\051)-368(and)-369(Excellent)-368(Doctoral)-369(Thesis)]TJ 0 -9.962 Td [(in)-445(China)-446(Simulation)-445(Federation)-446(\0502018\051,)-445(and)-446(the)-445(\002nalist)-446(for)-445(Excellent)]TJ 0 -9.963 Td [(Doctoral)-372(Thesis)-371(in)-372(China)-372(Education)-371(Society)-372(of)-372(Electronics)-371(\0502018\051.)-372(He)]TJ 0 -9.963 Td [(w)10(as)-351(also)-350(the)-351(recipient)-350(of)-351(best)-350(paper)-351(a)15(w)10(ard)-350(for)-351(23rd)-350(IEEE)-351(International)]TJ 0 -9.962 Td [(Conference)-460(on)-460(Industrial)-460(T)70(echnology\050IEEE)-460(IES)-459(ICIT)-460(2022\051.)-460(He)-460(is)-460(a)]TJ 0 -9.963 Td [(senior)-350(member)-350(of)-350(IEEE,)-350(and)-350(a)-350(MIET)-350(member)-350(of)-350(IET)74(.)]TJ
+ET
+1 0 0 1 313.747 124.721 cm
+q
+.70622 0 0 .70622 0 0 cm
+q
+1 0 0 1 0 0 cm
+/Fm12 Do
+Q
+Q
+1 0 0 1 -313.747 -124.721 cm
+BT
+/F100 8.2192 Tf 394.827 209.231 Td [(Muhammad)-324(Zubair)-325(Ashraf)]TJ/F101 8.2192 Tf 100.243 0 Td [(recei)25(v)15(ed)-308(his)-308(B.E.)]TJ -100.243 -9.962 Td [(de)15(gree)-335(in)-336(Electronic)-335(Engineering)-336(and)-335(M.S.)-336(de-)]TJ 0 -9.963 Td [(gree)-269(in)-269(Industrial)-269(Electronic)-269(from)-269(NED)-269(Uni)25(v)15(er)20(-)]TJ 0 -9.963 Td [(sity)-475(of)-474(Engineering)-475(and)-474(T)70(echnology)-475(Karachi,)]TJ 0 -9.962 Td [(P)15(akistan)-411(in)-412(2010)-411(and)-412(2013,)-411(respecti)25(v)15(ely)65(.)-412(Cur)20(-)]TJ 0 -9.963 Td [(rently)65(,)-600(he)-599(is)-600(pursuing)-599(his)-600(Ph.D.)-599(in)-600(Control)]TJ 0 -9.963 Td [(Science)-342(and)-342(Engineering)-342(at)-342(Harbin)-342(Institute)-343(of)]TJ 0 -9.962 Td [(T)70(echnology)65(,)-336(Harbin,)-336(China.)-336(His)-336(research)-337(inter)20(-)]TJ 0 -9.963 Td [(ests)-262(encompass)-262(mission)-262(planning,)-263(optimization,)]TJ 0 -9.963 Td [(and)-350(arti\002cial)-350(intelligence.)]TJ
+0 g 0 G
+ -333.138 -82.755 Td [(A)55(UTHOR)-350(ET)-350(AL.:)-350(SHOR)60(T)-350(AR)60(TICLE)-350(TITLE)]TJ 481.942 0 Td [(17)]TJ
+0 g 0 G
+ET
